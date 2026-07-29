@@ -1,0 +1,4 @@
+interface:
+  display_name: "简历优化"
+  short_description: "对比简历与JD截图并安全输出优化版简历"
+  default_prompt: "使用 $resume-jd-optimizer 对 PDF 或 Word 简历与 JD 截图进行对比评分，并生成一份事实不变的优化版简历。"
